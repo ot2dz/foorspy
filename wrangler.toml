@@ -1,0 +1,11 @@
+name = "foorspy-ai"
+main = "src/index.ts"
+compatibility_date = "2026-07-04"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "foorspy-ai"
+database_id = "ec3a5096-1dac-4a7f-a052-ee57c1a797fd"
+
+[triggers]
+crons = ["17 2 * * *"]

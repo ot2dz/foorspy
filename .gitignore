@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.DS_Store
+*.log
+*.local
+.env
+.env.*
+~$*
+image.png
+store home page.md
